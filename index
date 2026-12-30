@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hatırlatıcı</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;color:#1c2430}h1{color:#0f766e}</style></head><body>
+<h1>Hatırlatıcı</h1>
+<p>Windows için günlük yapılacaklar listesi ve saatli hatırlatma programı. İşlerinizi yazar, tamamladıkça işaretlersiniz; bitmeyen işler ertesi güne aktarılır.</p>
+<p>İsterseniz Google ile giriş yaparak listenizi kendi bilgisayarlarınız arasında eşitleyebilirsiniz. Program bunun için Google Drive'ınızdaki yalnızca kendisine ayrılmış uygulama veri klasörünü kullanır; diğer dosyalarınızı göremez.</p>
+<p><a href="gizlilik.html">Gizlilik politikası</a></p>
+</body></html>
